@@ -3,7 +3,7 @@ const FILES = [
   "./",
   "./index.html",
   "./blokerC.css",
-  "./bloker.js",
+  "./blokerC.js",
   "./manifest.json",
   "./sw.js",
   "./icon-192.png",
